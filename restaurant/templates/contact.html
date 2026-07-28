@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Contact</title>
+</head>
+<body style="font-family: Arial, sans-serif; margin: 0; background: #E8F5E9; color: #222;">
+    <div style="padding: 30px;">
+        <nav style="margin-bottom: 20px;">
+            <a href="{% url 'home' %}" style="color: #2E7D32; margin-right: 15px;">Home</a>
+            <a href="{% url 'menu' %}" style="color: #2E7D32; margin-right: 15px;">Menu</a>
+            <a href="{% url 'about' %}" style="color: #2E7D32; margin-right: 15px;">About</a>
+            <a href="{% url 'contact' %}" style="color: #2E7D32;">Contact</a>
+        </nav>
+
+        <h1 style="color: #2E7D32;">Contact Us</h1>
+        <p><strong>Address:</strong> {{ address }}</p>
+        <p><strong>Phone:</strong> {{ phone }}</p>
+        <p><strong>Map:</strong> <a href="{{ map_url }}" target="_blank">Open in Google Maps</a></p>
+    </div>
+</body>
+</html>

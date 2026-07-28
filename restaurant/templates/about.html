@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>About</title>
+</head>
+<body style="font-family: Arial, sans-serif; margin: 0; background: #F4F1DE; color: #222;">
+    <div style="padding: 30px;">
+        <nav style="margin-bottom: 20px;">
+            <a href="{% url 'home' %}" style="color: #7F4F24; margin-right: 15px;">Home</a>
+            <a href="{% url 'menu' %}" style="color: #7F4F24; margin-right: 15px;">Menu</a>
+            <a href="{% url 'about' %}" style="color: #7F4F24; margin-right: 15px;">About</a>
+            <a href="{% url 'contact' %}" style="color: #7F4F24;">Contact</a>
+        </nav>
+
+        <h1 style="color: #7F4F24;">About Us</h1>
+        <p style="font-size: 18px; line-height: 1.8;">{{ story }}</p>
+    </div>
+</body>
+</html>
